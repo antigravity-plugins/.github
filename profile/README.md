@@ -1,47 +1,109 @@
 <div align="center">
 
-# Antigravity Plugins & Skills Suite
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/antigravity-plugins/.github/main/assets/org-hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/antigravity-plugins/.github/main/assets/org-hero-light.svg">
+  <img alt="Antigravity Plugins & Skills — 5 On-Demand /slash Agent Skills and 4 Sandboxed Runtime Plugins" src="https://raw.githubusercontent.com/antigravity-plugins/.github/main/assets/org-hero-light.svg" width="100%">
+</picture>
 
-**Official 1 + 4 Engineering Plugin Matrix for Google Antigravity (Desktop 2.0 · IDE · `agy` CLI)**  
-*零基线损耗 1 + 4 增强全家桶：5 轨零污染记忆 · 毫秒级算力/缓存遥测 · 后台桌面/浏览器 CUA · 零明文 GitHub 硬护栏*
+<br>
 
-[![Suite Version](https://img.shields.io/github/v/tag/antigravity-plugins/antigravity-plugins?label=suite&sort=semver&style=flat-square&color=38BDF8&labelColor=0F172A)](https://github.com/antigravity-plugins/antigravity-plugins)
-[![GitHub Stars](https://img.shields.io/github/stars/antigravity-plugins/antigravity-plugins?style=flat-square&color=FACC15&labelColor=0F172A)](https://github.com/antigravity-plugins/antigravity-plugins/stargazers)
-[![Node.js >= 20](https://img.shields.io/badge/node-%3E%3D20-22C55E?style=flat-square&logo=node.js&logoColor=white&labelColor=0F172A)](https://github.com/antigravity-plugins/antigravity-plugins#quick-install)
-[![MIT License](https://img.shields.io/badge/license-MIT-22C55E?style=flat-square&labelColor=0F172A)](https://github.com/antigravity-plugins/antigravity-plugins/blob/main/LICENSE)
+**Official 1 + 4 Engineering Matrix for Google Antigravity (Desktop 2.0 · IDE · `agy` CLI)**  
+*零基线损耗 1 + 4 增强全家桶：5 个按需 `/slash` Agent Skills · 4 个沙盒化运行时插件 · 一行跨平台套件 CLI*
+
+<p align="center">
+  <a href="https://github.com/antigravity-plugins/antigravity-plugins"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/antigravity-plugins/.github/main/assets/cta-star-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/antigravity-plugins/.github/main/assets/cta-star-light.svg"><img alt="Star the 1 + 4 Suite Repo" src="https://raw.githubusercontent.com/antigravity-plugins/.github/main/assets/cta-star-light.svg" width="336"></picture></a>
+  &nbsp;&nbsp;
+  <a href="https://antigravity-plugins.github.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/antigravity-plugins/.github/main/assets/cta-web-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/antigravity-plugins/.github/main/assets/cta-web-light.svg"><img alt="Interactive Studio — antigravity-plugins.github.io" src="https://raw.githubusercontent.com/antigravity-plugins/.github/main/assets/cta-web-light.svg" width="336"></picture></a>
+</p>
+
+[![antigravity-plugins Stars](https://img.shields.io/github/stars/antigravity-plugins/antigravity-plugins?style=flat-square&label=antigravity-plugins&color=38BDF8&labelColor=0B101B)](https://github.com/antigravity-plugins/antigravity-plugins)
+[![agy-memory-harness Stars](https://img.shields.io/github/stars/antigravity-plugins/agy-memory-harness?style=flat-square&label=agy-memory-harness&color=0052FF&labelColor=0B101B)](https://github.com/antigravity-plugins/agy-memory-harness)
+[![agy-context-monitor Stars](https://img.shields.io/github/stars/antigravity-plugins/agy-context-monitor?style=flat-square&label=agy-context-monitor&color=2DD4BF&labelColor=0B101B)](https://github.com/antigravity-plugins/agy-context-monitor)
+[![agy-cua-desktop Stars](https://img.shields.io/github/stars/antigravity-plugins/agy-cua-desktop?style=flat-square&label=agy-cua-desktop&color=38BDF8&labelColor=0B101B)](https://github.com/antigravity-plugins/agy-cua-desktop)
+[![agy-github Stars](https://img.shields.io/github/stars/antigravity-plugins/agy-github?style=flat-square&label=agy-github&color=0D9488&labelColor=0B101B)](https://github.com/antigravity-plugins/agy-github)
+
+**English** · [简体中文版本](https://github.com/antigravity-plugins/.github/blob/main/profile/README.zh-CN.md) · [Interactive Studio](https://antigravity-plugins.github.io) · [15-Second Install](#3-15-second-one-command-install)
 
 </div>
 
 ---
 
-## Quick Install / 一键选装全家桶
+## 1. Five On-Demand `/slash` Agent Skills
+
+Every skill in the suite remains dormant at startup (`0` idle context tokens) and loads its `SKILL.md` workflow only when triggered via `/slash` command or matched intent:
+
+| Skill Command | Trigger Scenario | Idle Token Cost | Backing Repository |
+| :--- | :--- | :---: | :--- |
+| **`/antigravity-suite`** | Audit, install, update, or troubleshoot suite plugins in chat | `0` | [`antigravity-plugins`](https://github.com/antigravity-plugins/antigravity-plugins) |
+| **`/memory-harness`** | Manage 5-track memory, native rules, live trace, and todos | `0` | [`agy-memory-harness`](https://github.com/antigravity-plugins/agy-memory-harness) |
+| **`/context-monitor`** | Query exact context fill %, 3-way cache hit rates, quota & `tok/s` | `0` | [`agy-context-monitor`](https://github.com/antigravity-plugins/agy-context-monitor) |
+| **`/cua-desktop`** | Run background-first Windows/macOS/Linux GUI & browser CUA | `0` | [`agy-cua-desktop`](https://github.com/antigravity-plugins/agy-cua-desktop) |
+| **`/github`** | Operate repos, PRs, Issues, Releases & Actions safely in `Turbo` | `0` | [`agy-github`](https://github.com/antigravity-plugins/agy-github) |
+
+---
+
+## 2. Four Sandboxed Runtime Plugins + Flagship Hub
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/antigravity-plugins/.github/main/assets/skills-plugins-map-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/antigravity-plugins/.github/main/assets/skills-plugins-map-light.svg">
+    <img alt="How On-Demand /slash Skills and Sandboxed Runtime Plugins Compose" src="https://raw.githubusercontent.com/antigravity-plugins/.github/main/assets/skills-plugins-map-light.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/antigravity-plugins/agy-memory-harness"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/antigravity-plugins/.github/main/assets/card-memory-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/antigravity-plugins/.github/main/assets/card-memory-light.svg"><img alt="agy-memory-harness — 5-track memory and skill workbench" src="https://raw.githubusercontent.com/antigravity-plugins/.github/main/assets/card-memory-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/antigravity-plugins/agy-context-monitor"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/antigravity-plugins/.github/main/assets/card-monitor-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/antigravity-plugins/.github/main/assets/card-monitor-light.svg"><img alt="agy-context-monitor — context window, cache hit, and tok/s telemetry" src="https://raw.githubusercontent.com/antigravity-plugins/.github/main/assets/card-monitor-light.svg" width="49%"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/antigravity-plugins/agy-cua-desktop"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/antigravity-plugins/.github/main/assets/card-cua-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/antigravity-plugins/.github/main/assets/card-cua-light.svg"><img alt="agy-cua-desktop — script-first desktop GUI and logged-in browser CUA" src="https://raw.githubusercontent.com/antigravity-plugins/.github/main/assets/card-cua-light.svg" width="49%"></picture></a>
+  <a href="https://github.com/antigravity-plugins/agy-github"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/antigravity-plugins/.github/main/assets/card-github-dark.svg"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/antigravity-plugins/.github/main/assets/card-github-light.svg"><img alt="agy-github — zero-plaintext GitHub OAuth bridge and 4-tier Turbo guardrails" src="https://raw.githubusercontent.com/antigravity-plugins/.github/main/assets/card-github-light.svg" width="49%"></picture></a>
+</p>
+
+| Flagship Hub | Role in Matrix | Runtime Overhead | Key Capabilities |
+| :--- | :--- | :---: | :--- |
+| [**`antigravity-plugins`**](https://github.com/antigravity-plugins/antigravity-plugins) | **1 + 4 Suite Portal & Installer Hub** | `0` MCP · `0` Hooks · `0` Rules | Interactive cross-platform `suite.mjs` CLI, preset orchestration (`all` / `core-dev`), `doctor` health audits, and `/antigravity-suite` runbook |
+
+---
+
+## 3. 15-Second One-Command Install
 
 **Windows (PowerShell):**
 
 ```powershell
+# Full 1 + 4 suite
 irm https://raw.githubusercontent.com/antigravity-plugins/antigravity-plugins/main/install.ps1 | iex
+
+# Core developer preset (agy-memory-harness + agy-context-monitor + agy-github)
+& ([scriptblock]::Create((irm https://raw.githubusercontent.com/antigravity-plugins/antigravity-plugins/main/install.ps1))) --preset core-dev --yes
 ```
 
 **macOS / Linux:**
 
 ```bash
+# Full 1 + 4 suite
 curl -fsSL https://raw.githubusercontent.com/antigravity-plugins/antigravity-plugins/main/install.sh | sh
+
+# Core developer preset (agy-memory-harness + agy-context-monitor + agy-github)
+curl -fsSL https://raw.githubusercontent.com/antigravity-plugins/antigravity-plugins/main/install.sh | sh -s -- --preset core-dev --yes
 ```
 
----
+**Native Antigravity CLI (`agy`):**
 
-## 1 + 4 Plugin Matrix / 套件矩阵
+```bash
+agy plugin install https://github.com/antigravity-plugins/antigravity-plugins
+```
 
-| Layer | Repository | Purpose | Stars |
-| :--- | :--- | :--- | :---: |
-| **Hub Portal** | [**antigravity-plugins**](https://github.com/antigravity-plugins/antigravity-plugins) | Zero-overhead meta-plugin (`0` MCP / `0` hooks) + interactive cross-platform suite installer & blueprint | ![Stars](https://img.shields.io/github/stars/antigravity-plugins/antigravity-plugins?style=flat-square) |
-| **Memory & Workbench** | [**agy-memory-harness**](https://github.com/antigravity-plugins/agy-memory-harness) | 5-track zero-git-pollution memory, Project ⇄ Global skill/rule workbench, live trajectory inspector with Chinese translation & cross-session todos | ![Stars](https://img.shields.io/github/stars/antigravity-plugins/agy-memory-harness?style=flat-square) |
-| **Telemetry & Cost** | [**agy-context-monitor**](https://github.com/antigravity-plugins/agy-context-monitor) | Exact context fill %, 3-way cache hit rates, 1:0.1:5 equivalent quota, millisecond `tok/s` speed, Aux Pane & Windows top-bar capsule | ![Stars](https://img.shields.io/github/stars/antigravity-plugins/agy-context-monitor?style=flat-square) |
-| **Desktop & Browser CUA** | [**agy-cua-desktop**](https://github.com/antigravity-plugins/agy-cua-desktop) | Script-first, background-first desktop GUI & logged-in Chrome/Edge automation via Cua Driver (`<150ms` COM context & Turbo guardrails) | ![Stars](https://img.shields.io/github/stars/antigravity-plugins/agy-cua-desktop?style=flat-square) |
-| **GitHub Control & Guard** | [**agy-github**](https://github.com/antigravity-plugins/agy-github) | Zero-plaintext `gh` OS-keyring OAuth bridge to GitHub official MCP (`46+` tools), sandbox-safe `github_api` & 4-tier Turbo `PreToolUse` guardrails | ![Stars](https://img.shields.io/github/stars/antigravity-plugins/agy-github?style=flat-square) |
+> **Tip:** Prefer coding, telemetry, and GitHub guardrails without desktop GUI automation? Pass `--preset core-dev` to install `agy-memory-harness`, `agy-context-monitor`, and `agy-github` cleanly in one shot.
 
 ---
 
-## Maintainers / 维护团队
+## 4. Star Support & Maintainers
 
-Built and maintained by **[Nodifferentiable](https://github.com/Nodifferentiable)** and **[huxin-li](https://github.com/huxin-li)**.
+> [!NOTE]
+> GitHub Organizations do not have an organization-level **Star** button. To bookmark the entire 1 + 4 suite and follow new releases, click ⭐ **Star** on the flagship repository: **[`antigravity-plugins/antigravity-plugins`](https://github.com/antigravity-plugins/antigravity-plugins)**.
+
+Built and maintained by **[Nodifferentiable](https://github.com/Nodifferentiable)** and **[huxin-li](https://github.com/huxin-li)** · Explore the live catalog at **[antigravity-plugins.github.io](https://antigravity-plugins.github.io)**.

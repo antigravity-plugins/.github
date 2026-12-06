@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="antigravity-plugins organization emblem">
+  <defs>
+    <radialGradient id="brand-glow-c" cx="42%" cy="40%" r="50%">
+      <stop offset="0%" stop-color="#0052FF" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0052FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="brand-glow-t" cx="62%" cy="62%" r="48%">
+      <stop offset="0%" stop-color="#0D9488" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0D9488" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wing-left" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0052FF"/>
+    </linearGradient>
+    <linearGradient id="wing-right" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+    <linearGradient id="frame-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#243047" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#2DD4BF" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Deep Graphite Full-Bleed Canvas -->
+  <rect x="0" y="0" width="512" height="512" fill="#0B101B"/>
+  <rect x="0" y="0" width="512" height="512" fill="url(#brand-glow-c)"/>
+  <rect x="0" y="0" width="512" height="512" fill="url(#brand-glow-t)"/>
+
+  <!-- Subtle Architectural Orbit Ring -->
+  <circle cx="256" cy="256" r="184" fill="none" stroke="#192338" stroke-width="2"/>
+  <circle cx="256" cy="256" r="146" fill="none" stroke="#1E2B44" stroke-width="1.5" stroke-dasharray="6 8"/>
+
+  <!-- Diagonal Spoke Connectors to 4 Orthogonal Plugin Nodes -->
+  <line x1="126" y1="126" x2="206" y2="206" stroke="#38BDF8" stroke-width="2.5" stroke-opacity="0.45"/>
+  <line x1="386" y1="126" x2="306" y2="206" stroke="#2DD4BF" stroke-width="2.5" stroke-opacity="0.45"/>
+  <line x1="126" y1="386" x2="206" y2="306" stroke="#2DD4BF" stroke-width="2.5" stroke-opacity="0.45"/>
+  <line x1="386" y1="386" x2="306" y2="306" stroke="#38BDF8" stroke-width="2.5" stroke-opacity="0.45"/>
+
+  <!-- 4 Corner Nodes -->
+  <circle cx="126" cy="126" r="16" fill="#121A2B" stroke="#38BDF8" stroke-width="3"/>
+  <circle cx="126" cy="126" r="6" fill="#38BDF8"/>
+
+  <circle cx="386" cy="126" r="16" fill="#121A2B" stroke="#2DD4BF" stroke-width="3"/>
+  <circle cx="386" cy="126" r="6" fill="#2DD4BF"/>
+
+  <circle cx="126" cy="386" r="16" fill="#121A2B" stroke="#2DD4BF" stroke-width="3"/>
+  <circle cx="126" cy="386" r="6" fill="#2DD4BF"/>
+
+  <circle cx="386" cy="386" r="16" fill="#121A2B" stroke="#38BDF8" stroke-width="3"/>
+  <circle cx="386" cy="386" r="6" fill="#38BDF8"/>
+
+  <!-- Central Hexagonal Architectural Housing -->
+  <polygon points="256,118 375,187 375,325 256,394 137,325 137,187" fill="#121A2B" stroke="url(#frame-grad)" stroke-width="3"/>
+
+  <!-- Dual-Facet Antigravity Architectural Prism -->
+  <polygon points="256,154 176,336 226,336 256,262" fill="url(#wing-left)"/>
+  <polygon points="256,154 336,336 286,336 256,262" fill="url(#wing-right)"/>
+
+  <!-- Precision Keystone Apex -->
+  <polygon points="256,204 282,250 256,296 230,250" fill="#F8FAFC"/>
+  <polygon points="256,220 269,250 256,280 243,250" fill="#0B101B" opacity="0.18"/>
+</svg>
